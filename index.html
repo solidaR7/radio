@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>𝙍𝙖𝙙𝙞𝙤 𝙤𝙛𝙛𝙡𝙞𝙣𝙚 𝙥𝙯𝙙𝙧</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen p-4" style="background-image: url('tlo.png'); background-size: cover; background-position: center;">
+
+  <!-- Animowany Tekst (tytuł) -->
+  <div class="mb-8">
+    <h1 id="animatedText" class="text-4xl font-bold text-center text-white drop-shadow-lg"></h1>
+  </div>
+
+  <!-- Przyciski do cofania i przesuwania -->
+  <div class="flex gap-4 mb-8">
+    <button id="backBtn" class="bg-gradient-to-r from-gray-700 via-gray-800 to-gray-900 hover:from-gray-800 hover:to-gray-950 text-white font-bold py-3 px-6 rounded-lg shadow-xl transition-transform transform hover:scale-105 hover:shadow-2xl flex items-center gap-2 focus:outline-none">
+      ⏮️ 1min
+    </button>
+    <button id="forwardBtn" class="bg-gradient-to-r from-gray-700 via-gray-800 to-gray-900 hover:from-gray-800 hover:to-gray-950 text-white font-bold py-3 px-6 rounded-lg shadow-xl transition-transform transform hover:scale-105 hover:shadow-2xl flex items-center gap-2 focus:outline-none">
+      1 min⏭️
+    </button>
+  </div>
+
+  <!-- Powiększony i zmieniający się przycisk odtwarzania -->
+  <button id="playBtn" class="bg-gradient-to-r from-pink-500 via-pink-600 to-pink-700 hover:from-pink-600 hover:to-pink-800 text-white font-bold py-4 px-12 rounded-full shadow-xl transition-transform transform hover:scale-110 hover:shadow-2xl focus:outline-none mb-4 text-2xl font-semibold">
+    ▶️ Play Radio
+  </button>
+
+  <!-- Ukryty element audio -->
+  <audio id="music" src="muzyka.mp3" loop></audio>
+
+  <!-- Napis DVD-style "by Adam" -->
+  <div id="dvdText">by adam</div>
+
+  <!-- Pasek głośności -->
+  <div id="volumeControl">
+    <input type="range" id="volumeSlider" min="0" max="1" step="0.01" orient="vertical">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
